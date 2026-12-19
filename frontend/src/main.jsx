@@ -257,6 +257,7 @@ function App() {
           <div className="nav-group-items">
             <button className={view === 'model' ? 'nav-item active' : 'nav-item'} aria-current={view === 'model' ? 'page' : undefined} onClick={() => navigate('model')}>Sobre a avaliação</button>
             <button className={view === 'requirements' ? 'nav-item active' : 'nav-item'} aria-current={view === 'requirements' ? 'page' : undefined} onClick={() => navigate('requirements')}>Requisitos do trabalho</button>
+            <a className="nav-item" href={projectLinks.githubUrl} target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
             {youtubeLink(projectLinks.youtubeUrl) ? <a className="nav-item" href={youtubeLink(projectLinks.youtubeUrl)} target="_blank" rel="noopener noreferrer">YouTube <span aria-hidden="true">↗</span></a> : null}
             <button className={view === 'academic' ? 'nav-item active' : 'nav-item'} aria-current={view === 'academic' ? 'page' : undefined} onClick={() => navigate('academic')}>Sobre o aluno</button>
           </div>
