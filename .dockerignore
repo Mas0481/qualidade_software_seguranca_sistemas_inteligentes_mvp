@@ -1,0 +1,21 @@
+# Ambiente e dados de execução do computador não entram na imagem.
+.git
+.venv
+.python
+.tools
+.pytest_cache
+.pytest-work
+**/__pycache__
+**/*.pyc
+**/node_modules
+frontend/dist
+runtime
+.env
+.env.*
+!.env.example
+entrega
+experiments/v2
+data/source.zip
+*.log
+
+reports/

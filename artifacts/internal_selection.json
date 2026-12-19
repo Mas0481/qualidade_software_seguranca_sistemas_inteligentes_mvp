@@ -1,0 +1,174 @@
+[
+  {
+    "feature_set": "basic",
+    "algorithm": "KNN",
+    "columns": [
+      "enrolled",
+      "approved",
+      "grade",
+      "tuition_current",
+      "scholarship",
+      "daytime",
+      "debtor",
+      "age"
+    ],
+    "metrics": {
+      "f1_macro": 0.859068781285484,
+      "dropout_recall": 0.752858399296394,
+      "dropout_precision": 0.8991055259292642
+    },
+    "parameters": "{'classifier__n_neighbors': 7, 'classifier__weights': 'uniform', 'preprocessing__numeric': MinMaxScaler()}"
+  },
+  {
+    "feature_set": "basic",
+    "algorithm": "Arvore",
+    "columns": [
+      "enrolled",
+      "approved",
+      "grade",
+      "tuition_current",
+      "scholarship",
+      "daytime",
+      "debtor",
+      "age"
+    ],
+    "metrics": {
+      "f1_macro": 0.8521920149115881,
+      "dropout_recall": 0.8135444151275286,
+      "dropout_precision": 0.8252456741036681
+    },
+    "parameters": "{'classifier__class_weight': 'balanced', 'classifier__max_depth': 8, 'classifier__min_samples_leaf': 25}"
+  },
+  {
+    "feature_set": "basic",
+    "algorithm": "NaiveBayes",
+    "columns": [
+      "enrolled",
+      "approved",
+      "grade",
+      "tuition_current",
+      "scholarship",
+      "daytime",
+      "debtor",
+      "age"
+    ],
+    "metrics": {
+      "f1_macro": 0.7858852878915359,
+      "dropout_recall": 0.6587510993843448,
+      "dropout_precision": 0.8044437302949715
+    },
+    "parameters": "{'classifier__var_smoothing': 0.01, 'preprocessing__numeric': StandardScaler()}"
+  },
+  {
+    "feature_set": "basic",
+    "algorithm": "SVM",
+    "columns": [
+      "enrolled",
+      "approved",
+      "grade",
+      "tuition_current",
+      "scholarship",
+      "daytime",
+      "debtor",
+      "age"
+    ],
+    "metrics": {
+      "f1_macro": 0.8706265329153888,
+      "dropout_recall": 0.8082673702726474,
+      "dropout_precision": 0.8718594219628293
+    },
+    "parameters": "{'classifier__C': 8, 'classifier__class_weight': {'Dropout': 1.5, 'Graduate': 1}, 'preprocessing__numeric': MinMaxScaler()}"
+  },
+  {
+    "feature_set": "expanded",
+    "algorithm": "KNN",
+    "columns": [
+      "enrolled",
+      "approved",
+      "grade",
+      "tuition_current",
+      "scholarship",
+      "daytime",
+      "debtor",
+      "age",
+      "evaluations",
+      "without_evaluations",
+      "credited"
+    ],
+    "metrics": {
+      "f1_macro": 0.8552053519501547,
+      "dropout_recall": 0.7467018469656992,
+      "dropout_precision": 0.8955361205193703
+    },
+    "parameters": "{'classifier__n_neighbors': 7, 'classifier__weights': 'uniform', 'preprocessing__numeric': MinMaxScaler()}"
+  },
+  {
+    "feature_set": "expanded",
+    "algorithm": "Arvore",
+    "columns": [
+      "enrolled",
+      "approved",
+      "grade",
+      "tuition_current",
+      "scholarship",
+      "daytime",
+      "debtor",
+      "age",
+      "evaluations",
+      "without_evaluations",
+      "credited"
+    ],
+    "metrics": {
+      "f1_macro": 0.8478379257250207,
+      "dropout_recall": 0.820580474934037,
+      "dropout_precision": 0.8106330947481751
+    },
+    "parameters": "{'classifier__class_weight': 'balanced', 'classifier__max_depth': 8, 'classifier__min_samples_leaf': 25}"
+  },
+  {
+    "feature_set": "expanded",
+    "algorithm": "NaiveBayes",
+    "columns": [
+      "enrolled",
+      "approved",
+      "grade",
+      "tuition_current",
+      "scholarship",
+      "daytime",
+      "debtor",
+      "age",
+      "evaluations",
+      "without_evaluations",
+      "credited"
+    ],
+    "metrics": {
+      "f1_macro": 0.7831992672974678,
+      "dropout_recall": 0.6578715919085313,
+      "dropout_precision": 0.7984426611053838
+    },
+    "parameters": "{'classifier__var_smoothing': 0.01, 'preprocessing__numeric': StandardScaler()}"
+  },
+  {
+    "feature_set": "expanded",
+    "algorithm": "SVM",
+    "columns": [
+      "enrolled",
+      "approved",
+      "grade",
+      "tuition_current",
+      "scholarship",
+      "daytime",
+      "debtor",
+      "age",
+      "evaluations",
+      "without_evaluations",
+      "credited"
+    ],
+    "metrics": {
+      "f1_macro": 0.8719550997886222,
+      "dropout_recall": 0.820580474934037,
+      "dropout_precision": 0.8638600227213663
+    },
+    "parameters": "{'classifier__C': 8, 'classifier__class_weight': 'balanced', 'preprocessing__numeric': MinMaxScaler()}"
+  }
+]

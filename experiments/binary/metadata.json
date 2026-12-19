@@ -1,0 +1,247 @@
+{
+  "version": "3.0.0",
+  "task": "binary_dropout_vs_graduation",
+  "class_counts": {
+    "Graduate": 2209,
+    "Dropout": 1421
+  },
+  "excluded_rows": 794,
+  "approved": true,
+  "algorithm": "SVM",
+  "feature_set": "basic",
+  "features": [
+    "enrolled",
+    "approved",
+    "grade",
+    "tuition_current",
+    "scholarship",
+    "daytime",
+    "debtor",
+    "age"
+  ],
+  "classes": [
+    "Dropout",
+    "Graduate"
+  ],
+  "parameters": "{'classifier__C': 8, 'classifier__class_weight': {'Dropout': 1.5, 'Graduate': 1}, 'preprocessing__numeric': MinMaxScaler()}",
+  "metrics": {
+    "f1_macro": 0.8672656061618157,
+    "dropout_recall": 0.8091468777484608,
+    "dropout_precision": 0.8630393996247655,
+    "report": {
+      "Dropout": {
+        "precision": 0.8630393996247655,
+        "recall": 0.8091468777484608,
+        "f1-score": 0.8352246935996369,
+        "support": 1137.0
+      },
+      "Graduate": {
+        "precision": 0.8819368879216539,
+        "recall": 0.9173740803621958,
+        "f1-score": 0.8993065187239945,
+        "support": 1767.0
+      },
+      "accuracy": 0.875,
+      "macro avg": {
+        "precision": 0.8724881437732097,
+        "recall": 0.8632604790553283,
+        "f1-score": 0.8672656061618157,
+        "support": 2904.0
+      },
+      "weighted avg": {
+        "precision": 0.8745379746318598,
+        "recall": 0.875,
+        "f1-score": 0.8742166305812966,
+        "support": 2904.0
+      }
+    },
+    "baseline_f1_macro": 0.37829158638407195
+  },
+  "historical_holdout": {
+    "f1_macro": 0.8813790098578509,
+    "dropout_recall": 0.823943661971831,
+    "dropout_precision": 0.8830188679245283,
+    "report": {
+      "Dropout": {
+        "precision": 0.8830188679245283,
+        "recall": 0.823943661971831,
+        "f1-score": 0.8524590163934426,
+        "support": 284.0
+      },
+      "Graduate": {
+        "precision": 0.8915401301518439,
+        "recall": 0.9298642533936652,
+        "f1-score": 0.9102990033222591,
+        "support": 442.0
+      },
+      "accuracy": 0.8884297520661157,
+      "macro avg": {
+        "precision": 0.887279499038186,
+        "recall": 0.8769039576827481,
+        "f1-score": 0.8813790098578509,
+        "support": 726.0
+      },
+      "weighted avg": {
+        "precision": 0.8882067438260071,
+        "recall": 0.8884297520661157,
+        "f1-score": 0.887672892733025,
+        "support": 726.0
+      }
+    },
+    "baseline_f1_macro": 0.3784246575342466
+  },
+  "nested_cv": {
+    "outer_folds": 5,
+    "inner_folds": 3,
+    "fold_metrics": [
+      {
+        "fold": 1,
+        "feature_set": "selection",
+        "algorithm": "selection",
+        "f1_macro": 0.8680844622720049,
+        "dropout_recall": 0.8061674008810573,
+        "dropout_precision": 0.8672985781990521,
+        "parameters": "basic/SVM"
+      },
+      {
+        "fold": 2,
+        "feature_set": "selection",
+        "algorithm": "selection",
+        "f1_macro": 0.8739184994386104,
+        "dropout_recall": 0.8193832599118943,
+        "dropout_precision": 0.8691588785046729,
+        "parameters": "basic/SVM"
+      },
+      {
+        "fold": 3,
+        "feature_set": "selection",
+        "algorithm": "selection",
+        "f1_macro": 0.8531604620011626,
+        "dropout_recall": 0.7807017543859649,
+        "dropout_precision": 0.8557692307692307,
+        "parameters": "basic/SVM"
+      },
+      {
+        "fold": 4,
+        "feature_set": "selection",
+        "algorithm": "selection",
+        "f1_macro": 0.8693170118197917,
+        "dropout_recall": 0.793859649122807,
+        "dropout_precision": 0.8829268292682927,
+        "parameters": "basic/SVM"
+      },
+      {
+        "fold": 5,
+        "feature_set": "selection",
+        "algorithm": "selection",
+        "f1_macro": 0.8716234120489439,
+        "dropout_recall": 0.8458149779735683,
+        "dropout_precision": 0.8421052631578947,
+        "parameters": "basic/SVM"
+      }
+    ]
+  },
+  "cv_results": [
+    {
+      "feature_set": "basic",
+      "algorithm": "Arvore",
+      "f1_macro_mean": 0.8482939930899962,
+      "f1_macro_std": 0.011121739872470974,
+      "dropout_recall_mean": 0.7933611561944509,
+      "dropout_recall_std": 0.0251591983587709,
+      "dropout_precision_mean": 0.8331090201803834,
+      "dropout_precision_std": 0.014612616163494494
+    },
+    {
+      "feature_set": "basic",
+      "algorithm": "KNN",
+      "f1_macro_mean": 0.8477249877065596,
+      "f1_macro_std": 0.008551838096849947,
+      "dropout_recall_mean": 0.7572803153257593,
+      "dropout_recall_std": 0.016700594041241683,
+      "dropout_precision_mean": 0.8646300903854524,
+      "dropout_precision_std": 0.013618569592526929
+    },
+    {
+      "feature_set": "basic",
+      "algorithm": "NaiveBayes",
+      "f1_macro_mean": 0.7845332524289739,
+      "f1_macro_std": 0.011503020478996331,
+      "dropout_recall_mean": 0.657063915294845,
+      "dropout_recall_std": 0.0457481596553187,
+      "dropout_precision_mean": 0.8069790068992303,
+      "dropout_precision_std": 0.044422754610454085
+    },
+    {
+      "feature_set": "basic",
+      "algorithm": "SVM",
+      "f1_macro_mean": 0.8672207695161027,
+      "f1_macro_std": 0.008171219183418918,
+      "dropout_recall_mean": 0.8091854084550583,
+      "dropout_recall_std": 0.02500513624938706,
+      "dropout_precision_mean": 0.8634517559798287,
+      "dropout_precision_std": 0.015340646317050125
+    },
+    {
+      "feature_set": "expanded",
+      "algorithm": "Arvore",
+      "f1_macro_mean": 0.8466351863674045,
+      "f1_macro_std": 0.016445227530635542,
+      "dropout_recall_mean": 0.8109243372749054,
+      "dropout_recall_std": 0.022891894529987127,
+      "dropout_precision_mean": 0.8153046153454717,
+      "dropout_precision_std": 0.02080035051782995
+    },
+    {
+      "feature_set": "expanded",
+      "algorithm": "KNN",
+      "f1_macro_mean": 0.8385960843751186,
+      "f1_macro_std": 0.006199086885087011,
+      "dropout_recall_mean": 0.7388128912589844,
+      "dropout_recall_std": 0.016379013357260656,
+      "dropout_precision_mean": 0.8605378551987221,
+      "dropout_precision_std": 0.02290244958159459
+    },
+    {
+      "feature_set": "expanded",
+      "algorithm": "NaiveBayes",
+      "f1_macro_mean": 0.7840854705104598,
+      "f1_macro_std": 0.011784092113514439,
+      "dropout_recall_mean": 0.6588183012597574,
+      "dropout_recall_std": 0.04381278962192443,
+      "dropout_precision_mean": 0.803012538929347,
+      "dropout_precision_std": 0.03834882197597071
+    },
+    {
+      "feature_set": "expanded",
+      "algorithm": "SVM",
+      "f1_macro_mean": 0.866916896652992,
+      "f1_macro_std": 0.011583065994381001,
+      "dropout_recall_mean": 0.8162261380323054,
+      "dropout_recall_std": 0.025503402312982315,
+      "dropout_precision_mean": 0.856535157875417,
+      "dropout_precision_std": 0.019727568597001276
+    },
+    {
+      "feature_set": "selection",
+      "algorithm": "selection",
+      "f1_macro_mean": 0.8672207695161027,
+      "f1_macro_std": 0.008171219183418918,
+      "dropout_recall_mean": 0.8091854084550583,
+      "dropout_recall_std": 0.02500513624938706,
+      "dropout_precision_mean": 0.8634517559798287,
+      "dropout_precision_std": 0.015340646317050125
+    }
+  ],
+  "train_rows": 2904,
+  "test_rows": 726,
+  "sklearn_version": "1.7.2",
+  "python_version": "3.12.16",
+  "source_url": "https://archive.ics.uci.edu/static/public/697/predict+students+dropout+and+academic+success.zip",
+  "source_sha256": "3ef126de5cefff26eb11fbb4237f1a1401cb64b488e2f1d598c23cedeb4c45ae",
+  "protocol_sha256": "500e01aaf170470c5745515e8a673cfc9acee3502b9a0bdf21be25512a7af628",
+  "seed": 42,
+  "evaluation_status": "reused_public_data_requires_external_validation",
+  "scope": "Evasao versus conclusao entre trajetorias com desfecho conhecido. Enrolled excluido. Indicadores do primeiro semestre, notas de 0 a 20. Dados publicos reutilizados; uso prospectivo com estudantes ativos ainda requer validacao externa.",
+  "model_sha256": "e6c74de821e4e3cd00332a0c4dcc4dde1a66f091efbed5f3fe81568f6d39ff93"
+}

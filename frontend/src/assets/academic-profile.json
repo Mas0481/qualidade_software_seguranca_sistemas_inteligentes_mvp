@@ -1,0 +1,16 @@
+{
+  "student": {
+    "name": "Marcio Almeida da Silva",
+    "registration": "4052026000976"
+  },
+  "institution": {
+    "name": "PUC-Rio",
+    "fullName": "Pontifícia Universidade Católica do Rio de Janeiro"
+  },
+  "course": {
+    "name": "Engenharia de Software",
+    "level": "Pós-graduação",
+    "sprint": "Qualidade de Software, Segurança e Sistemas Inteligentes",
+    "url": "https://pucrio.grupoa.education/plataforma/course/3385978"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "dropout_precision_min": 0.75,
+  "dropout_recall_min": 0.8,
+  "evaluation_status": "reused_public_data_requires_external_validation",
+  "expanded_min_gain": 0.01,
+  "f1_macro_min": 0.8,
+  "feature_sets": {
+    "basic": [
+      "enrolled",
+      "approved",
+      "grade",
+      "tuition_current",
+      "scholarship",
+      "daytime",
+      "debtor",
+      "age"
+    ],
+    "expanded": [
+      "enrolled",
+      "approved",
+      "grade",
+      "tuition_current",
+      "scholarship",
+      "daytime",
+      "debtor",
+      "age",
+      "evaluations",
+      "without_evaluations",
+      "credited"
+    ]
+  },
+  "holdout_fraction": 0.2,
+  "inner_folds": 3,
+  "outer_folds": 5,
+  "rationale": "Binario: F1 macro >= 0.80, recall de evasao >= 0.80 e precisao de evasao >= 0.75, tanto na CV aninhada quanto no holdout binario de desenvolvimento. Excluir Enrolled. Selecao interna e comparacao de oito e onze campos. Politica fixada antes dos resultados.",
+  "search_spaces": {
+    "Arvore": "{'classifier__max_depth': [4, 8], 'classifier__min_samples_leaf': [10, 25], 'classifier__class_weight': [None, 'balanced', {'Dropout': 1.5, 'Graduate': 1}]}",
+    "KNN": "{'preprocessing__numeric': [StandardScaler(), MinMaxScaler()], 'classifier__n_neighbors': [7, 21], 'classifier__weights': ['uniform', 'distance']}",
+    "NaiveBayes": "{'preprocessing__numeric': [StandardScaler(), MinMaxScaler()], 'classifier__var_smoothing': [1e-09, 0.01]}",
+    "SVM": "{'preprocessing__numeric': [StandardScaler(), MinMaxScaler()], 'classifier__C': [2, 8], 'classifier__class_weight': [None, 'balanced', {'Dropout': 1.5, 'Graduate': 1}]}"
+  },
+  "seed": 42,
+  "version": "3.0.0"
+}

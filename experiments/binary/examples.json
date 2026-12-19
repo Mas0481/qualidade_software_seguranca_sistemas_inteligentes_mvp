@@ -1,0 +1,24 @@
+[
+  {
+    "enrolled":6,
+    "approved":6,
+    "grade":14.3333333333,
+    "tuition_current":1,
+    "scholarship":1,
+    "daytime":1,
+    "debtor":1,
+    "age":19,
+    "target":"Graduate"
+  },
+  {
+    "enrolled":5,
+    "approved":0,
+    "grade":0.0,
+    "tuition_current":0,
+    "scholarship":0,
+    "daytime":0,
+    "debtor":0,
+    "age":49,
+    "target":"Dropout"
+  }
+]

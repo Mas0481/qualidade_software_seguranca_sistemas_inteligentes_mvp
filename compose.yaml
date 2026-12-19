@@ -1,0 +1,19 @@
+name: aluno-em-foco
+services:
+  app:
+    build:
+      context: .
+      target: application
+    image: aluno-em-foco:local
+    ports:
+      - "127.0.0.1:${ALUNO_PORT:-8003}:8002"
+    environment:
+      ALUNO_DATA_DIR: /app/runtime
+    volumes:
+      - alunos-data:/app/runtime
+    restart: unless-stopped
+    init: true
+    security_opt:
+      - no-new-privileges:true
+volumes:
+  alunos-data:

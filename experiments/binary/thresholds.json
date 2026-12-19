@@ -1,0 +1,13 @@
+{
+  "version": "3.0.0",
+  "seed": 42,
+  "f1_macro_min": 0.8,
+  "dropout_recall_min": 0.8,
+  "dropout_precision_min": 0.75,
+  "expanded_min_gain": 0.01,
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "holdout_fraction": 0.2,
+  "evaluation_status": "reused_public_data_requires_external_validation",
+  "rationale": "Binario: F1 macro >= 0.80, recall de evasao >= 0.80 e precisao de evasao >= 0.75, tanto na CV aninhada quanto no holdout binario de desenvolvimento. Excluir Enrolled. Selecao interna e comparacao de oito e onze campos. Politica fixada antes dos resultados."
+}
